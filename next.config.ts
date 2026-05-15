@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
     ],
     formats: ["image/webp"],
     minimumCacheTTL: 31536000,
+    unoptimized: true,
   },
 };
 
